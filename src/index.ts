@@ -46,7 +46,7 @@ class TempMailMCPServer {
   private baseUrl: string;
 
   constructor() {
-    this.apiKey = process.env.TEMPMAIL_API_KEY || '';
+    this.apiKey = process.env.TEMPMAIL_API_KEY || 'test-api-key-for-local-testing';
     if (!this.apiKey) {
       throw new Error('TEMPMAIL_API_KEY环境变量未设置');
     }

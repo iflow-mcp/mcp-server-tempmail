@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-tempmail",
+  "name": "@iflow-mcp/mcp-server-tempmail",
   "version": "1.0.1",
   "description": "MCP server for temporary email management using ChatTempMail API",
   "mcpName": "io.github.Selenium39/mcp-server-tempmail",
